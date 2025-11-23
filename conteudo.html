@@ -1,0 +1,1288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprendendo Informática</title>
+    <link rel="stylesheet" href="style2.css">
+    <link rel="icon" href="img/images.jfif" type="image/x-icon">
+    <script src="pontuar.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <img src="img/images.jfif" alt="Ícone" class="iconex">
+            <h1>Info das máticas</h1>
+            <nav>
+                <a href="index.html">Início</a>
+                <a href="conteudo.html">Conteúdo</a>
+                <a href="questoes.html">Questões</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="contato.html">links</a>
+                <a href="playground.html">Playground</a>
+            </nav>
+            <div id="placar" style="font-weight: bold;">Pontos: 0</div>
+        </div>
+    </header>
+
+    <main>
+        <div class="texto">
+            <h2>Estruturas de controle de fluxo em python</h2>  
+                <p>🤓 Observe o conceito:</p>
+                <pre><code>for i in range(10): 
+        print("sim")</code></pre>
+                <p> O <b>for</b> é o laço que usamos para repetir um processo, principalmente quando sabemos quando ele vai acabar. Depois dele, nomeamos um índice — no caso, o <code>i</code>. O <code>in</code> significa “dentro de”, e o <code>range</code> define o intervalo ou a quantidade de repetições. No exemplo a seguir, o laço de repetição irá percorrer uma lista com alguns nomes e de acordo com o nome ele vai apresentar uma resposta diferente.</p>
+                <img src="img/exemplo1.png" alt="Exemplo de laço com for">
+                <p></b>O <b>while</b> é outro tipo de laço, usado principalmente para loops cujo término não sabemos exatamente quando vai acontecer. Junto dele, colocamos uma condição que define se a repetição continua ou se encerra.</p>
+                <pre><code>
+            CR7 = 10
+            Messi = 7
+            while CR7 > Messi:
+                print("Cristiano Ronaldo: Eu sou o melhor.")
+                Messi += 1
+            print("Messi: Nivelados...")
+                </code></pre>
+                <p>No exemplo de baixo a repetição vai continuar pedindo uma senha até o usuário digitar corretamente.</p>
+                <img src="img/exemplo2.png" alt="">
+            </ul>
+
+            <h2>Não parece ser grande coisa...</h2>
+            <p>Loops tornam nossos programas mais simples e organizados. Eles evitam que tenhamos que repetir tarefas manualmente e ajudam a evitar erros. Sempre que há repetição de algo, é um bom momento para usar um loop.</p>
+            <p>Por exemplo:</p>
+            <ul>
+                <li>Enviar mensagens automáticas para uma lista de contatos.</li>
+                <li>Calcular a soma de todos os números de uma lista.</li>
+                <li>Mostrar uma tabela com dados de alunos ou produtos.</li>
+            </ul>
+            <p>Na imagem abaixo eu faço o programa repetindo a frase que eu quero enviar no zap e copio do terminal:</p>
+            <img src="img/exemplo3.png" alt="Exemplo de laço com for">
+            <p>Na imagem abaixo eu colo o que saiu do terminal na conversa:</p>
+            <img src="img/c-exemplo3.png" alt="">
+
+            <h2>Exemplo Simples em Python</h2>
+            <p>Imagine que queremos imprimir os números de 1 a 5 na tela. Em vez de escrever 5 linhas iguais, podemos usar um loop:</p>
+            <pre><code>
+    for i in range(1, 6):
+        print("Número:", i)
+            </code></pre>
+            <p>O resultado será:</p>
+            <pre><code>
+    Número: 1
+    Número: 2
+    Número: 3
+    Número: 4
+    Número: 5
+            </code></pre>
+            <p>Viu? Muito mais rápido do que escrever linha por linha.</p>
+
+            <h2>Cuidados ao Usar Loops</h2>
+            <ul>
+                <li>Evite loops que nunca param, chamados de <b>loops infinitos</b>.</li><br>
+                
+            <p>Eles acontecem quando a condição do loop nunca deixa de ser verdadeira, ou quando esquecemos de atualizar as variáveis de controle.  
+            Se isso acontecer, o programa pode travar ou rodar pra sempre (e ninguém quer ver o PC fritando por um <code>while True</code> esquecido... né?).
+            </p>
+
+                <p>
+                    Para interromper um loop de propósito, podemos usar o comando <b>break</b>.  
+                    Ele faz o programa <i>parar o loop imediatamente</i>, mesmo que a condição ainda seja verdadeira.
+                </p><br>
+
+                <img src="img/exempo4.png" alt="Cuidados com loops">
+
+                <br><br>
+                <p>
+                    Outro comando útil é o <b>continue</b>.  
+                    Diferente do <b>break</b>, ele <i>não encerra o loop</i> — apenas pula para a próxima repetição, ignorando o que vem depois dele dentro do bloco, que nem uma pessoa aí....
+                </p>
+
+                <pre><code>
+            for i in range(6):
+                if i == 3:
+                    continue  # Pula o número 3
+                print(i)
+            print("Loop encerrado!")
+                </code></pre>
+
+                <p>
+                    No exemplo acima, o número 3 não é exibido porque o <code>continue</code> faz o loop "pular" essa iteração e seguir em frente.
+                </p><br>
+
+                <li>Mantenha sempre a <b>indentação</b> correta em Python — é ela que indica o que o computador deve repetir.</li>
+                <li>Atualize corretamente as variáveis que controlam o loop, senão ele pode se comportar de forma inesperada.</li>
+            </ul>
+
+            <h2>Mais um Exemplo Divertido</h2>
+            <p>Suponha que você queira mostrar no computador os nomes dos seus amigos que estão ti devendo um pix um por um:</p>
+            <pre><code>
+    amigos = ["Ana", "Carlos", "Beatriz", "João"]
+
+    for amigo in amigos:
+        print("Oi, " + amigo + "! Cadê o pix??")
+            </code></pre>
+            <p>Isso exibirá:</p>
+            <pre><code>
+Oi, Ana! Cadê o pix??
+Oi, Carlos! Cadê o pix?? 
+Oi, Beatriz! Cadê o pix??
+Oi, João! Cadê o pix??
+            </code></pre>
+            <p>Percebe como o loop facilita repetir ações sem esforço?</p>
+            <h2>Aninhamento de loops</h2>
+            <p>
+                Às vezes, precisamos de um loop dentro de outro loop — isso se chama <b>aninhamento de loops</b>.  
+                O loop interno é executado completamente a cada iteração do loop externo, criando várias combinações de repetições.  
+                É como se uma pessoa só desse uma garfada depois que todas as outras à sua frente terminassem a dela 😄.
+            </p>
+
+            <p>
+                Por exemplo, imagine que temos uma lista de listas, ou queremos imprimir uma tabela de multiplicação.  
+                Podemos usar um <b>for</b> dentro de outro <b>for</b>:
+            </p>
+
+            <pre><code>
+            for i in range(1, 4):  # Loop externo
+                for j in range(1, 4):  # Loop interno
+                    print(f"{i} x {j} = {i*j}")
+            </code></pre>
+
+            <p>
+                No exemplo acima, para cada valor de <code>i</code>, o loop interno percorre todos os valores de <code>j</code>.  
+                Resultado? Uma tabela organizada de multiplicação! 🔢
+            </p>
+
+            <pre><code>
+    1 x 1 = 1
+    1 x 2 = 2
+    1 x 3 = 3
+    2 x 1 = 2
+    2 x 2 = 4
+    2 x 3 = 6
+    3 x 1 = 3
+    3 x 2 = 6
+    3 x 3 = 9                
+            </code></pre>
+
+            <p>
+                Você também pode aninhar <b>while</b> dentro de <b>for</b>, ou <b>for</b> dentro de <b>while</b>.  
+                Só tome cuidado para não criar loops infinitos acidentalmente, porque aí seu programa vai    “pocar”.
+            </p>
+
+            <p>
+                💡 Dica²: aninhamento de loops é como uma missão dentro de outra missão 
+                    — a missão interna precisa ser concluída completamente cada vez que a externa avança uma etapa.
+            </p>
+
+
+            <div class="questoes-container">
+                 <h2>Questões com resposta</h2>
+                <!-- Nível Fácil -->
+                <div class="questao nivel-facil">
+                    <h2>🟡 Nível Fácil <span class="nivel-icone">★</span></h2>
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Escreva um programa que imprima os nomes dos 9 Titãs de Attack on Titan um por um usando um laço.</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Saída:
+Titã Fundador
+Titã de Ataque
+Titã Colossal
+Titã Fêmea
+Titã Bestial
+Titã Mandíbula
+Titã Encouraçado
+Titã da Carroça
+Titã Martelo de Guerra</code></pre>
+                                </div>
+                               <img src="img/aot.png" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-titas'); pontuar('questaotitas')">Ver Resposta</button>
+                        </div>
+                    </div>
+
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Faça um programa que repita a frase "Dattebayo!" 10 vezes na tela.</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Saída:
+Dattebayo!
+Dattebayo!
+Dattebayo!
+Dattebayo!
+Dattebayo!
+Dattebayo!
+Dattebayo!
+Dattebayo!
+Dattebayo!
+Dattebayo!</code></pre>
+                                </div>
+                               <img src="img/naruto.jpeg" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-dattebayo'); pontuar('questaona')">Ver Resposta</button>
+                        </div>
+                    </div>
+
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Faça um programa que leia o nome de 5 personagens de One Piece e depois os imprima em ordem inversa.</p>
+                                <p>DICA: você pode inverter a lista da seguinte forma: nova_lista = lista[::-1]. 
+                                    Ou utilizar a função reversed() diretamente no loop.</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de entrada:
+Luffy
+Zoro
+Ace
+Garp
+Brook
+                                
+Exemplo de saída: 
+Brook
+Garp
+Ace
+Zoro
+Luffy</code></pre>
+                                </div>
+                               <img src="img/onepiece.jpeg" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-op'); pontuar('questaoop')">Ver Resposta</button>
+                        </div>
+                    </div>
+
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Crie um programa que exiba os 12 Cavaleiros de Ouro de Cavaleiros do Zodíaco.</p>
+                                <p>(Ou só 5 deles, mucho texto)</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de saída:
+Mu de Áries
+Aldebaran de Touro
+Saga de Gêmeos
+Máscara da Morte de Câncer
+Aiolia de Leão
+Shaka de Virgem
+Dohko de Libra
+Milo de Escorpião
+Aiolos de Sagitário
+Shura de Capricórnio
+Camus de Aquário
+Afrodite de Peixes</code></pre>
+                                </div>
+                               <img src="img/cavaleiroszodiaco.jpeg" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-cz'); pontuar('questaocz')">Ver Resposta</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nível Intermediário -->
+                <div class="questao nivel-intermediario">
+                    <h2>🟠 Nível Intermediário <span class="nivel-icone">★★</span></h2>
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Faça um programa que percorra cada letra da palavra "kamehameha" e conte quantas vezes aparece a letra 'a'. Toda vez que encontrarmos uma, aumentamos a contagem, ajudando o Goku a controlar seus "Kamehamehas" e cuidar da garganta — afinal, gritar demais faz mal.</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de entrada:
+KAMEHAMEHAAAAAAAAAAAAAAAAAA
+                                
+Exemplo de saída: 
+20</code></pre>
+                                </div>
+                               <img src="img/vegetto38.jpeg" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-kamehameha'); pontuar('questaokamehameha')">Ver Resposta</button>
+                        </div>
+                    </div>
+
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Peça ao usuário 10 nomes de personagens de Pokémon e mostre apenas os que começam com a letra "P".</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de entrada:
+Pidgey
+Pikachu
+Bulbasaur
+Charizard
+Pancham
+Piplup
+                                
+Exemplo de saída: 
+Pidgey
+Pikachu
+Pancham
+Piplup</code></pre>
+                                </div>
+                               <img src="img/pikachu.jpeg" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-pk'); pontuar('questaopk')">Ver Resposta</button>
+                        </div>
+                    </div>
+
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Leia um número N, que representa a altura, e exiba uma pirâmide de asteriscos representando a construção de blocos do Minecraft.</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de entrada:
+3
+                                
+Exemplo de saída: 
+  *
+ ***
+*****</code></pre>
+                                </div>
+                               <img src="img/minecraft.jpeg" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-mine'); pontuar('questaomine')">Ver Resposta</button>
+                        </div>
+                    </div>
+
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Faça um programa que leia 6 nomes de personagens de Avengers e mostre quantos deles têm mais de 6 letras no nome.</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de entrada:
+Hulk
+Homem de Ferro
+Thor
+Homem Formiga
+Booster Gold?
+Loki
+                                
+Exemplo de saída: 
+3</code></pre>
+                                </div>
+                               <img src="img/avengers.jpeg" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-avengers'); pontuar('questaoavangers')">Ver Resposta</button>
+                        </div>
+                    </div>
+
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Crie um programa que imprima as falas do Pikachu ("Pika pika!") repetidas 5 vezes usando um laço.</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de saída:
+Pika Pika!
+Pika Pika!
+Pika Pika!
+Pika Pika!
+Pika Pika!</code></pre>
+                                </div>
+                               <img src="img/pikachu2.jpeg" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-pika'); pontuar('questaopika')">Ver Resposta</button>
+                        </div>
+                    </div>
+
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Leia uma lista de episódios de Naruto (números) e mostre quais são múltiplos de 10.</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de entrada:
+10
+720
+427
+223
+134
+                                
+Exemplo de saída: 
+10
+720</code></pre>
+                                </div>
+                               <img src="img/painnaruto.jpeg" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-epnaruto'); pontuar('questaoepnaruto')">Ver Resposta</button>
+                        </div>
+                    </div>
+
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Faça um programa que leia uma frase e conte quantos espaços existem nela (como se fosse contar os balões de fala em um quadrinho).</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de entrada:
+vai tomando
+Ele era um pequenino comparado aos...
+é pra apanhar e ficar calado
+oloco
+Brutal, não sobrou nada...
+começou a chover
+                                
+Exemplo de saída: 
+1
+5
+5
+0
+3
+2</code></pre>
+                                </div>
+                               <img src="img/jegue.png" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-frasesespaco'); pontuar('questaofrasesespaco')">Ver Resposta</button>
+                        </div>
+                    </div>
+
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Leia os nomes de 10 personagens de Dragon Ball e mostre o maior nome (em quantidade de letras).</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de entrada:
+Vegeta
+Janemba
+Majin Boo
+Goku
+Gohan
+Piccolo
+Yamcha
+Broly
+Bills
+Bojack
+                                
+Exemplo de saída: 
+Majin Boo</code></pre>
+                                </div>
+                               <img src="img/android16.jpg" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-qtdlet'); pontuar('questaodaqtdlet')">Ver Resposta</button>
+                        </div>
+                    </div>
+
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Leia uma palavra e mostre se ela é um palíndromo</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de entrada:
+Anna
+Ariel
+Tarzan
+                                
+Exemplo de saída: 
+É um palíndromo!
+Não é um palíndromo.
+Não é um palíndromo.</code></pre>
+                                </div>
+                               <img src="img/anna.png" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-palin'); pontuar('questaopalin')">Ver Resposta</button>
+                        </div>
+                    </div>
+
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Faça um programa que gere os 12 primeiros números da sequência de Fibonacci, simulando o crescimento do poder de luta do Vegeta.</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de saída: 
+0
+1
+1
+2
+3
+5
+8
+13
+21
+34
+55
+89
+144
+</code></pre>
+                                </div>
+                               <img src="img/vegetacareca.png" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-fibVeg'); pontuar('questaofibveg')">Ver Resposta</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nível Avançado -->
+                <div class="questao nivel-avancado">
+                    <h2>🔴 Nível Avançado <span class="nivel-icone">★★★</span></h2>
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Crie um programa que leia uma lista de personagens de Rick and Morty e organize em ordem alfabética.</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de entrada:
+4
+Rick
+Betty
+Morty
+Jerry
+
+Exemplo de saída:
+Betty
+Jerry
+Morty
+Rick</code></pre>
+                                </div>
+                               <img src="img/rickandmorty.jpeg" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-rmordena'); pontuar('questaomordena')">Ver Resposta</button>
+                        </div>
+                    </div>
+
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Leia o nome de um anime e conte quantas vogais existem nele.</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de entrada:
+Dragon Ball Z
+
+Exemplo de saída:
+3</code></pre>
+                                </div>
+                               <img src="img/dbzlogo.jpg" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-vogais'); pontuar('questaovogais')">Ver Resposta</button>
+                        </div>
+                    </div>
+
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Crie um programa que desenhe uma borda de * em volta da palavra "Totoro".</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de saída:
+
+********
+*Totoro*
+********
+</code></pre>
+                                </div>
+                               <img src="img/totoro.jpeg" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-totoro'); pontuar('questaototoro')">Ver Resposta</button>
+                        </div>
+                    </div>
+
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Cebolinha está tentando mandar N mensagens para a Mônica dizendo "Mônica baixinha e dentuça!".  
+Ajude o Cebolinha a escrever um programa que repita essa mensagem N vezes.</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de entrada:
+10
+
+Exemplo de saída:
+Mônica baixinha e dentuça!
+Mônica baixinha e dentuça!
+Mônica baixinha e dentuça!
+Mônica baixinha e dentuça!
+Mônica baixinha e dentuça!
+Mônica baixinha e dentuça!
+Mônica baixinha e dentuça!
+Mônica baixinha e dentuça!
+Mônica baixinha e dentuça!
+Mônica baixinha e dentuça!
+</code></pre>
+                                </div>
+                               <img src="img/cebolinha.jpeg" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-tab'); pontuar('questaotab')">Ver Resposta</button>
+                        </div>
+                    </div>
+
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Leia os nomes dos 9 personagens principais de Naruto (time 7, senseis e vilões principais) e mostre-os em ordem inversa.</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de entrada:
+Naruto
+Sakura
+Sasuke
+Neji
+Tenten
+Rock Lee
+Kakashi
+Might Guy
+Sarutobi
+
+Exemplo de saída:
+Sarutobi
+Might Guy
+Kakashi
+Rock Lee
+Tenten
+Neji
+Sasuke
+Sakura
+Naruto
+</code></pre>
+                                </div>
+                               <img src="img/sasuke.png" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-9narutinho'); pontuar('questaonarutinho')">Ver Resposta</button>
+                        </div>
+                    </div>
+
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>🎮 Simule o jogo "Escolha sua Pokébola"! Peça ao usuário para digitar um número de 1 a 3 para escolher um Pokémon.  
+Mostre qual Pokémon ele escolheu e continue perguntando até que ele digite 0 para sair.</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de entrada:
+1
+2
+4
+3
+0
+
+Exemplo de saída:
+Você escolheu Bulbasaur!
+Você escolheu Squirtle!
+Escolha inválida! Tente novamente.
+Você escolheu Charmander!
+Saindo do jogo...
+</code></pre>
+                                </div>
+                               <img src="img/gengar.jpeg" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-escolhainicial'); pontuar('questaoescolhainicial')">Ver Resposta</button>
+                        </div>
+                    </div>
+
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Leia uma frase e substitua todas as vogais por *, simulando a voz do Patolino (Looney Tunes).</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de entrada:
+Seloko num compensa!
+
+Exemplo de saída:
+S*l*k* n*m c*mp*ns*!
+</code></pre>
+                                </div>
+                               <img src="img/patolino.jfif" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-patolino'); pontuar('questaopatolino')">Ver Resposta</button>
+                        </div>
+                    </div>
+
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Faça um programa que desenhe um quadrado 5x5 de #, representando os blocos do Tetris.</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de saída:
+#####
+#####
+#####
+#####
+#####
+</code></pre>
+                                </div>
+                               <img src="img/tetris.png" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-tetris'); pontuar('questaotetris')">Ver Resposta</button>
+                        </div>
+                    </div>
+
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Leia 5 falas de personagens de Simpsons e mostre qual delas é a mais longa.</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de entrada:
+Doh!
+Ay, caramba!
+Ninguém mexe com a minha irmã!
+Excelente!
+Hmmm... rosquinhas.
+
+Exemplo de saída:
+Mais longa: Ninguém mexe com a minha irmã!
+</code></pre>
+                                </div>
+                               <img src="img/simpsons.jpeg" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-simpsonsfalas'); pontuar('questaosimpsons')">Ver Resposta</button>
+                        </div>
+                    </div>
+
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Crie um programa que leia uma palavra e conte quantas palavras terminam com a letra "o".</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de entrada:
+Galeroso
+Sim
+Nem é nome
+Shoto
+
+Exemplo de saída:
+2
+</code></pre>
+                                </div>
+                               <img src="img/shikarebaixado.png" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-terminao'); pontuar('questaoterminao')">Ver Resposta</button>
+                        </div>
+                    </div>
+
+                    <div class="questao">
+                        <div class="questao-conteudo">
+                            <div class="questao-texto">
+                                <p>Leia uma matriz 4x4 e calcule a soma dos elementos da diagonal secundária, representando a "técnica em X" do Hunter x Hunter.</p><br>
+                            </div>
+                            <div class="exemplo-e-imagem">
+                                <div class="exemplos">
+                                    <pre><code>Exemplo de entrada:
+1 5 3 9
+4 8 2 7
+6 0 4 1
+3 2 9 5
+
+Exemplo de saída:
+14
+</code></pre>
+                                </div>
+                               <img src="img//hunterXhunter.jpeg" alt="Exemplo de estrutura de repetição com for" class="questao-img">
+                            </div>
+                            <button class="btn-ver" onclick="abrirModal('modal-hxh'); pontuar('questaohxh')">Ver Resposta</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Modais -->
+                <div id="modal-titas" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-titas')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+lista_tita = [ "Titã Fundador", "Titã de Ataque",
+            "Titã Colossal", "Titã Fêmea", "Titã Bestial", 
+            "Titã Mandíbula", "Titã Encouraçado",
+            "Titã da Carroça", "Titã Martelo de Guerra"]
+
+for nome_tita in lista_tita:
+    print(nome_tita)
+                        </code></pre>
+                        <p>✅ Aqui usamos um <code>for</code> para percorrer a lista de nomes dos Titãs. Lendo seria algo como: "Para cada <code>nome_tita</code> em <code>lista_titas</code> mostre <code>nome_tita</code>".</p>
+                    </div>
+                </div>
+                <div id="modal-dattebayo" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-dattebayo')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+for i in range(10):
+    print("Dattebayo!")
+                        </code></pre>
+                        <p>✅ Aqui usamos um <code>for</code> para repetir "Dattebayo" 10 vezes. O <code>i</code> é o índice que percorre um intervalo de 0 até 9 (10 valores). Imagine que um ninja pula de casa em casa e, a cada casa, ele fala "Dattebayo". Dessa forma, <code>i</code> é o ninja, e a mensagem no <code>print</code> é a fala dele.</p>
+                    </div>
+                </div>
+                <div id="modal-op" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-op')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+nomes = []
+for i in range(5):
+    nome = input("Digite o nome do personagem: ")
+    nomes.append(nome)
+for nome in reversed(nomes):
+    print(nome)
+                        </code></pre>
+                        <p>✅ Usamos um <code>for</code> para ler os nomes e armazená-los em uma lista, depois outro <code>for</code> com <code>reversed</code> para imprimir em ordem inversa.</p>
+                    </div>
+                </div>
+                <div id="modal-cz" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-cz')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+lista_cavaleiros = [
+    "Mu de Áries", "Aldebaran de Touro", "Saga de Gêmeos",
+    "Máscara da Morte de Câncer", "Aioria de Leão", "Shaka de Virgem",
+    "Dohko de Libra", "Milo de Escorpião", "Aioros de Sagitário",
+    "Shura de Capricórnio", "Camus de Aquário", "Afrodite de Peixes"
+]
+for nome_cavaleiro in lista_cavaleiros:
+    print(nome_cavaleiro)
+                        </code></pre>
+                        <p>✅ Usamos um <code>for</code> para percorrer e imprimir a lista dos 12 Cavaleiros de Ouro. Podendo ler assim: "Para cada nome_cavaleiro em lista_cavaleiros, imprima nome_cavaleiro".</p>
+                    </div>
+                </div>
+                <div id="modal-kamehameha" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-kamehameha')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+palavra = input("Digite a palavra: ")
+cont = 0
+for letra in palavra:
+    if letra.lower() == 'a':
+        cont += 1
+print(f"A letra 'a' aparece {cont} vezes.")
+                        </code></pre>
+                        <p>✅ Percorremos cada letra da palavra com um <code>for</code> e contamos as 'a' (ignorando maiúsculas para que não seja contado errado, o computador vê diferença em "A" e "a").</p>
+                    </div>
+                </div>
+                <div id="modal-pk" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-pk')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+nomes = []
+for i in range(10):
+    nome = input("Digite o nome do Pokémon: ")
+    nomes.append(nome)
+for nome in nomes:
+    if nome.lower().startswith('p'):
+        print(nome)
+                        </code></pre>
+                        <p>✅ Lemos 10 nomes com um <code>for</code> e mostramos os que começam com 'P' em outro loop.</p>
+                    </div>
+                </div>
+                <div id="modal-mine" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-mine')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+altura = int(input())
+
+for i in range(1, altura + 1):
+    espacos = altura - i
+    blocos = 2 * i - 1
+    print(" " * espacos + "*" * blocos)
+                        </code></pre>
+                        <p>✅ O <code>for</code> imprime linha por linha até formar a pirâmide. Para centralizar o desenho, calculamos a quantidade de espaços à esquerda usando <code>altura - i</code>, pois conforme o índice do loop aumenta, a quantidade de espaços diminui. <br><br> A quantidade de asteriscos cresce seguindo a sequência dos números ímpares, que pode ser representada por <code>2 * n - 1</code>. Isso garante que cada linha tenha largura suficiente para manter a simetria da pirâmide.</p>
+                    </div>
+                </div>
+                <div id="modal-avengers" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-avengers')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+nomes = []
+for i in range(6):
+    nome = input("Digite o nome: ")
+    nomes.append(nome)
+cont = 0
+for nome in nomes:
+    if len(nome) > 6:
+        cont += 1
+print(f"{cont} nomes têm mais de 6 letras.")
+                        </code></pre>
+                        <p>✅ Lemos os nomes e contamos quantos têm mais de 6 letras usando loops. A função <code>len</code> do Python retorna o tamanho de uma palavra (ou de uma lista, se necessário). O contador começa em 0 e, para cada nome na lista <code>nomes</code>, verifica-se o tamanho do nome e, se for maior que 6, incrementa-se o contador.</p>
+                    </div>
+                </div>
+                <div id="modal-pika" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-pika')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+for i in range(5):
+    print("Pika pika!")
+                        </code></pre>
+                        <p>✅ Simples loop <code>for</code> para repetir a fala 5 vezes. A cada ciclo do loop, representado pelo contador <code>i</code>, a frase do Pikachu é impressa.</p>
+                    </div>
+                </div>
+                <div id="modal-epnaruto" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-epnaruto')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+quant = int(input("Quantos episódios: "))
+episodios = []
+for i in range(quant):
+    ep = int(input("Digite o episódio: "))
+    episodios.append(ep)
+for ep in episodios:
+    if ep % 10 == 0:
+        print(ep)
+                        </code></pre>
+                        <p>✅ Lemos os episódios e mostramos os múltiplos de 10 usando um loop. A verificação é feita com <code>if ep % 10 == 0</code>, onde o operador <code>%</code> retorna o resto da divisão. Se o resto for 0, significa que o episódio é múltiplo de 10.</p>
+                    </div>
+                </div>
+                <div id="modal-frasesespaco" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-frasesespaco')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+frase = input("Digite a frase: ")
+cont = 0
+for char in frase:
+    if char == ' ':
+        cont += 1
+print(f"Há {cont} espaços.")
+                        </code></pre>
+                        <p>✅ Percorremos cada caractere e contamos espaços.</p>
+                    </div>
+                </div>
+                <div id="modal-qtdlet" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-qtdlet')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+nomes = []
+maior = ""
+for i in range(10):
+    nome = input("Digite o nome: ")
+    if len(nome) > len(maior):
+        maior = nome
+print(f"O maior nome é: {maior}")
+                        </code></pre>
+                       <p>✅ Lemos 10 nomes e, a cada entrada, verificamos se o tamanho do nome é maior que o do maior nome registrado até então. Se for, atualizamos a variável <code>maior</code>. Ao final, <code>maior</code> contém o nome com mais letras, que é exibido.</p>
+                    </div>
+                </div>
+                <div id="modal-palin" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-palin')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+palavra = input("Digite a palavra: ")
+eh_palindromo = True
+for i in range(len(palavra) // 2):
+    if palavra[i].lower() != palavra[-i-1].lower():
+        eh_palindromo = False
+        break
+if eh_palindromo:
+    print("É um palíndromo!")
+else:
+    print("Não é um palíndromo.")
+                        </code></pre>
+                        <p>✅ Lemos a palavra e verificamos se é um palíndromo, ou seja, se pode ser lida da mesma forma de frente para trás e de trás para frente.</p>  
+                        <p>Usamos um <code>for</code> que percorre apenas a metade da palavra (<code>len(palavra)//2</code>), porque basta comparar as letras da frente com as de trás.</p>  
+                        <p>No loop, comparamos a letra na posição <code>i</code> com a letra na posição <code>-i-1</code>. O índice <code>-i-1</code> serve para acessar as letras a partir do final da string: -1 é a última letra, -2 a penúltima, e assim por diante.</p>  
+                        <p>Se alguma letra não coincidir, definimos <code>eh_palindromo = False</code> e interrompemos o loop com <code>break</code>.  
+                        Ao final, verificamos <code>eh_palindromo</code> e mostramos a mensagem correspondente.</p>
+                    </div>
+                </div>
+                <div id="modal-fibVeg" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-fibVeg')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+a, b = 0, 1
+for i in range(12):
+    print(a)
+    a, b = b, a + b
+                        </code></pre>
+                        <p>✅ Geramos os primeiros 20 números da sequência de Fibonacci.  
+                        Começamos com <code>a = 0</code> e <code>b = 1</code>.  
+                        No loop <code>for</code>, imprimimos <code>a</code> e depois atualizamos os valores: <code>a</code> recebe o valor de <code>b</code> e <code>b</code> recebe <code>a + b</code> (a soma dos dois últimos números).  
+                        Isso cria a sequência onde cada número é a soma dos dois anteriores: 0, 1, 1, 2, 3, 5, 8, 13, ...</p>
+                    </div>
+                </div>
+                <div id="modal-rmordena" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-rmordena')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+quant = int(input("Quantos personagens: "))
+personagens = []
+for i in range(quant):
+    pers = input("Digite o nome: ")
+    personagens.append(pers)
+
+# Ordena a lista em ordem alfabética
+personagens.sort()
+
+# Mostra os personagens ordenados
+for pers in personagens:
+    print(pers)
+                        </code></pre>
+                        <p>✅ Lemos os nomes dos personagens e armazenamos em uma lista. Usamos o método <code>sort()</code> para ordenar a lista em ordem alfabética, sem precisar implementar um algoritmo manualmente. Depois, percorremos a lista ordenada e mostramos cada nome com um loop <code>for</code>.</p>
+                    </div>
+                </div>
+                <div id="modal-vogais" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-vogais')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+nome = input("Digite o nome do anime: ")
+vogais = 'aeiouAEIOU'
+cont = 0
+for char in nome:
+    if char in vogais:
+        cont += 1
+print(f"Há {cont} vogais.")
+                        </code></pre>
+                        <p>✅ Lemos o nome do anime e queremos contar quantas vogais ele possui.  
+                        Criamos a variável <code>vogais</code> contendo todas as vogais maiúsculas e minúsculas, para facilitar a verificação.  
+                        O <code>for char in nome</code> percorre cada letra da palavra, ou seja, "para cada caractere em nome, faça…".  
+                        Dentro do loop, usamos <code>if char in vogais</code> para verificar se a letra atual é uma vogal.  
+                        Sempre que encontramos uma vogal, aumentamos o contador <code>cont</code>.  
+                        No final, mostramos quantas vogais foram encontradas.</p>
+                    </div>
+                </div>
+                <div id="modal-totoro" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-totoro')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+palavra = "Totoro"
+comprimento = len(palavra) + 2
+
+for i in range(comprimento):
+    print('*', end='')
+print()  # pular linha
+
+print('*' + palavra + '*')
+
+for i in range(comprimento):
+    print('*', end='')
+print()
+                        </code></pre>
+                        <p>✅ Usa-se o <code>for</code> para gerar as linhas de cima e de baixo, mostrando como seria caso quiséssemos usar loops para controlar a repetição.  
+                        No loop, usamos <code>end=''</code> para que os asteriscos fiquem na mesma linha, e depois um <code>print()</code> vazio para pular a linha. Assim, a lógica do desenho é exatamente a mesma, apenas usando um loop para repetir os caracteres.</p>
+                    </div>
+                </div>
+                <div id="modal-tab" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-tab')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+n = int(input())
+for i in range(n):
+    print("Mônica baixinha e dentuça!")
+                        </code></pre>
+                        
+                        <p>✅ Usamos um <code>for</code> para repetir a mensagem 1000 vezes.  
+O loop percorre de 0 a 999 (total de 1000 iterações) e, a cada ciclo, imprime a mensagem do Cebolinha.  
+Dessa forma, ajudamos o Cebolinha a cumprir seu plano mirabolante sem precisar escrever manualmente cada mensagem.</p>
+                    </div>
+                </div>
+                <div id="modal-9narutinho" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-9narutinho')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+nomes = []
+for i in range(9):
+    nome = input("Digite o nome: ")
+    nomes.append(nome)
+for nome in reversed(nomes):
+    print(nome)
+                        </code></pre>
+                        <p>✅ Primeiro, lemos 9 nomes do usuário e guardamos na lista <code>nomes</code> usando um <code>for</code> que percorre de 0 a 8.  
+Em seguida, usamos <code>reversed(nomes)</code> para percorrer a lista de trás para frente e imprimimos cada nome.  
+Ou seja, o primeiro nome digitado será o último a ser mostrado, e o último digitado será o primeiro impresso.  
+Isso permite inverter a ordem sem precisar criar uma lista extra ou mexer na lista original.</p>
+                    </div>
+                </div>
+                <div id="modal-escolhainicial" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-escolhainicial')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+pokemons = ["Bulbasaur", "Charmander", "Squirtle"]
+
+while True:
+    num = int(input("Escolha 1, 2 ou 3 (0 para sair): "))
+    if num == 0:
+        print("Saindo do jogo...")
+        break
+    elif 1 <= num <= 3:
+        print(f"Você escolheu {pokemons[num - 1]}!")
+    else:
+        print("Escolha inválida! Tente novamente.")
+                        </code></pre>
+                        <p>✅ Criamos uma lista <code>pokemons</code> com os três Pokémon disponíveis.  
+Usamos um <code>while True</code> para repetir o jogo indefinidamente.  
+Dentro do loop, pedimos para o usuário digitar um número.  
+Se ele digitar <code>0</code>, usamos <code>break</code> para sair do loop.  
+Se o número estiver entre 1 e 3, mostramos o Pokémon correspondente usando o índice (<code>num - 1</code>, porque listas começam em 0).  
+Caso o usuário digite outro valor, mostramos uma mensagem de erro e o loop continua, garantindo que só escolhas válidas sejam exibidas.</p>
+                    </div>
+                </div>
+                <div id="modal-patolino" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-patolino')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+frase = input("Digite a frase: ")
+vogais = 'aeiouAEIOU'
+nova_frase = ''
+for char in frase:
+    if char in vogais:
+        nova_frase += '*'
+    else:
+        nova_frase += char
+print(nova_frase)
+                        </code></pre>
+                        <p>✅ Lemos uma frase e criamos uma nova frase onde todas as vogais são substituídas por '*'.  
+Usamos a variável <code>vogais</code> para listar quais caracteres serão substituídos.  
+O <code>for char in frase</code> percorre cada letra da frase, e se ela estiver em <code>vogais</code>, acrescentamos '*' à <code>nova_frase</code>; caso contrário, adicionamos a própria letra.  
+No final, mostramos a <code>nova_frase</code> completa com as substituições.</p>
+                    </div>
+                </div>
+                <div id="modal-tetris" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-tetris')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+for i in range(5):
+    for j in range(5):
+        print("#", end="")
+    print()
+                        </code></pre>
+                        <p>✅ Usamos loops aninhados para desenhar um quadrado 5x5 de "#".  
+O <code>for i in range(5)</code> percorre cada linha do quadrado.  
+Dentro dele, o <code>for j in range(5)</code> percorre cada coluna da linha atual e imprime um "#" sem pular a linha (<code>end=""</code> mantém tudo na mesma linha).  
+Depois que a linha é completa, usamos <code>print()</code> sozinho para pular para a próxima linha, repetindo o processo até formar o quadrado completo.  
+Essa estrutura lembra uma matriz: <code>i</code> representa o índice da linha e <code>j</code> o índice da coluna.</p>
+                    </div>
+                </div>
+                <div id="modal-simpsonsfalas" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-simpsonsfalas')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+falas = []
+maior = ""
+for i in range(10):
+    fala = input("Digite a fala: ")
+    if len(fala) > len(maior):
+        maior = fala
+print(f"Mais longa: {maior}")
+                        </code></pre>
+                        <p>✅ Lemos 10 falas dos simpsons e, a cada entrada, verificamos se ela é maior que a atual armazenada na variável <code>maior</code>.  
+A função <code>len(fala)</code> retorna o tamanho da fala. Se for maior, atualizamos <code>maior</code>.  
+Ao final, <code>maior</code> contém a fala com mais caracteres, que é exibida.</p>
+                    </div>
+                </div>
+                <div id="modal-terminao" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-terminao')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+lista = []
+
+n = int(input("Quantidade de palavras: "))
+for _ in range(n):
+    palavra = input("Digite a palavra: ")
+    lista.append(palavra)
+
+cont = 0
+for palavra in lista:
+    if palavra.lower().endswith('o'):
+        cont += 1
+
+print(f"Há {cont} palavras terminando com 'o'.")
+                        </code></pre>
+                        <p>✅ Usamos um <code>for</code> para percorrer a lista.  
+A função <code>endswith('o')</code> verifica se a palavra termina com a letra 'o' (usamos <code>lower()</code> para não diferenciar maiúsculas e minúsculas).  
+Se terminar com 'o', aumentamos o contador.  
+Ao final, mostramos quantas palavras terminam com 'o'.</p>
+                    </div>
+                </div>
+                <div id="modal-hxh" class="modal">
+                    <div class="modal-content">
+                        <span class="fechar" onclick="fecharModal('modal-hxh')">&times;</span>
+                        <h3>Resposta explicada</h3>
+                        <pre><code>
+matriz = []
+for i in range(4):
+    linha = list(map(int, input("Digite a linha: ").split()))
+    matriz.append(linha)
+soma = 0
+for i in range(4):
+    soma += matriz[i][3 - i]
+print(f"Soma da diagonal secundária: {soma}")
+                        </code></pre>
+                        <p>✅ Lemos uma matriz 4x4 representando a "técnica em X" do Hunter x Hunter.  
+Cada linha é inserida como uma lista de números e adicionada à matriz.  
+Depois, calculamos a soma da <strong>diagonal secundária</strong>, que vai do canto superior direito ao canto inferior esquerdo.  
+No loop, <code>i</code> indica a linha atual e <code>3 - i</code> indica a coluna correspondente da diagonal secundária.  
+Por exemplo, na primeira linha (<code>i = 0</code>), acessamos <code>matriz[0][3]</code>; na segunda (<code>i = 1</code>), <code>matriz[1][2]</code>, e assim por diante.  
+A cada iteração, somamos o valor à variável <code>soma</code> e, no final, mostramos o resultado.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function abrirModal(id) {
+            document.getElementById(id).style.display = "block";
+        }
+        function fecharModal(id) {
+            document.getElementById(id).style.display = "none";
+        }
+        window.onclick = function(event) {
+            const modais = document.getElementsByClassName("modal");
+            for (let m of modais) {
+                if (event.target == m) {
+                    m.style.display = "none";
+                }
+            }
+        }
+    </script>
+
+    <div id="toast" class="toast"></div>
+
+    <footer class="footer-minimalista">
+        <p>© 2025 Info das Máticas — Desenvolvido pelo criador 🤫.</p>
+    </footer>
+
+</body>
+</html>

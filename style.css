@@ -1,0 +1,386 @@
+/* ----------------- RESET GERAL E FONTE PADRÃO ----------------- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* ----------------- ESTILOS DO BODY E SCROLL ----------------- */
+html, body {
+    background-color: #444; /* Fundo escuro */
+    color: #f4f4f4; /* Texto claro */
+    scroll-behavior: smooth; /* Suaviza a rolagem */
+}
+
+/* ----------------- IMAGEM DO ÍCONE (USADA NO HEADER) ----------------- */
+.iconex {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid darkcyan;
+    object-fit: cover;
+}
+
+/* ----------------- HEADER (CABEÇALHO) ----------------- */
+header {
+    gap: 10px;
+    background-color: #222;
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3); /* sombra inferior */
+}
+
+/* ----------------- CONTAINER CENTRALIZADOR DO CONTEÚDO ----------------- */
+header .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+@media(max-width: 900px) {
+  header .container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  nav {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
+
+/* ----------------- LINKS DE NAVEGAÇÃO ----------------- */
+nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ----------------- SEÇÃO HERO (IMAGEM DE CAPA) ----------------- */
+.hero {
+    background: url('img/wallpaper.jfif') no-repeat center center/cover;
+    height: 400px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ----------------- SOBREPOSIÇÃO ESCURA DA HERO ----------------- */
+.overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 30px;
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* ----------------- ÁREA DE TEXTO (CAIXA PRINCIPAL DE CONTEÚDO) ----------------- */
+.texto {
+    text-align: justify;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    margin: 40px auto 0;
+    background-color: #222;
+    border-radius: 8px;
+    color: #f4f4f4;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 1200px;
+}
+
+/* Títulos dentro da caixa de texto */
+.texto h2 {
+    color: darkcyan;
+}
+
+/* Parágrafos dentro da caixa de texto */
+.texto p {
+    padding-left: 30px;
+}
+
+/* Listas dentro da caixa de texto */
+.texto ul {
+    padding-left: 40px;
+}
+
+/* Imagens dentro da caixa de texto */
+.texto img {
+    max-width: 100%;
+    height: auto;
+    width: 400px;
+    margin: 0 auto;
+}
+
+/* ----------------- QUESTÕES (CAIXAS DAS PERGUNTAS) ----------------- */
+.questao {
+    background-color: #222;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.questao-conteudo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.texto-questao {
+    flex: 1;
+    min-width: 250px;
+}
+
+.img-questao {
+    width: 200px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    object-fit: cover;
+}
+
+/* Botão para ver resposta */
+.btn-resposta {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: darkcyan;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-resposta:hover {
+    background-color: #008b8b;
+}
+
+/* Resposta individual — ponto de ancoragem */
+.resposta-individual {
+    scroll-margin-top: 100px; /* Espaço quando rolar até aqui */
+    margin-top: 40px;
+}
+
+/* ----------------- MENU DROPDOWN (SUBMENU DA NAV) ----------------- */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    background-color: #444;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    z-index: 1;
+    min-width: 160px;
+}
+
+.submenu a {
+    color: white;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.submenu a:hover {
+    background-color: #555;
+}
+
+/* Quando passar o mouse no dropdown, mostra o submenu */
+.dropdown:hover .submenu {
+    display: block;
+}
+
+pre code {
+    background-color: #1e1e1e; /* fundo da caixa */
+    color: #dcdcdc;            /* cor do texto */
+    padding: 10px;             /* espaço interno */
+    border-radius: 5px;        /* cantos arredondados */
+    display: block;            /* bloco inteiro */
+    overflow-x: auto;          /* barra de rolagem horizontal se necessário */
+}
+
+.lista-problemas {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 10px;
+}
+
+.lista-problemas li {
+    background-color: #222;
+    border-left: 4px solid darkcyan;
+    border-radius: 6px;
+    padding: 8px 12px;
+    transition: background-color 0.3s;
+}
+
+.lista-problemas li:hover {
+    background-color: #333;
+}
+
+.lista-problemas a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.lista-problemas a:hover {
+    text-decoration: underline;
+}
+
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 1000;
+    left: 0; 
+    top: 0;
+    width: 100%; 
+    height: 100%;
+    background-color: rgba(0,0,0,0.7);
+    padding-top: 60px;
+}
+
+.modal-content {
+    background-color: #222;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 600px;
+    color: white;
+    border-left: 4px solid darkcyan;
+    animation: aparecer 0.3s ease;
+}
+
+@keyframes aparecer {
+    from {opacity: 0; transform: scale(0.9);}
+    to {opacity: 1; transform: scale(1);}
+}
+
+.fechar {
+    color: #aaa;
+    float: right;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.fechar:hover {
+    color: white;
+}
+
+.btn-ver {
+    background-color: darkcyan;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.btn-ver:hover {
+    background-color: #008080;
+}
+
+h2 {
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+    .questao-conteudo {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .questao-img {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.questoes-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.nivel-facil h2 {
+    color: #f4c107; /* Amarelo para nível fácil */
+}
+
+.nivel-intermediario h2 {
+    color: #ff8c00; /* Laranja para nível intermediário */
+}
+
+.nivel-avancado h2 {
+    color: #dc3545; /* Vermelho para nível avançado */
+}
+
+.nivel-icone {
+    font-size: 1.2rem;
+    margin-left: 10px;
+}
+
+.questao-item {
+    margin-bottom: 20px;
+    animation: fadeIn 0.5s ease;
+}
+
+/* Toast para alert estilizado */
+#toast {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    min-width: 200px;
+    padding: 10px 20px;
+    background-color: darkcyan;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    z-index: 1000;
+}
+#toast.show {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
+.footer-minimalista {
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #777;
+}

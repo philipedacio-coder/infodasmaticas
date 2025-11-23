@@ -1,0 +1,177 @@
+:root{
+  --bg:#0f1220; --panel:#171a2b; --ink:#e8ebff; --muted:#a8b0d6;
+  --acc:#7c5cff; --ok:#2ecc71; --warn:#f1c40f; --bad:#e74c3c;
+  --border:#272b44;
+}
+*{ box-sizing:border-box }
+body{ margin:0; background:var(--bg); color:var(--ink); font:16px/1.5 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu }
+header{ position:relative; top:0; z-index:10; background:rgba(0,0,0,.25); backdrop-filter:saturate(120%) blur(6px); border-bottom:1px solid var(--border) }
+header .wrap{ max-width:1100px; margin:0 auto; padding:12px 20px; display:flex; gap:12px; align-items:center; justify-content:space-between }
+.tag{ font-size:.7em; background:var(--panel); padding:2px 8px; border-radius:999px; border:1px solid var(--border); margin-left:8px }
+main{ max-width:1100px; margin:0 auto; padding:20px }
+.muted{ color:var(--muted) }
+.toolbar{ display:flex; gap:8px; flex-wrap:wrap; margin:10px 0 14px }
+.btn{ padding:10px 14px; border-radius:12px; border:1px solid var(--border); background:var(--panel); color:var(--ink); cursor:pointer }
+.btn.primary{ background:var(--acc); color:#fff; border-color:transparent }
+.grid{ display:grid; grid-template-columns: 1fr 1fr; gap:12px }
+.panel{ background:var(--panel); border:1px solid var(--border); border-radius:16px; overflow:hidden }
+.panel h3{ margin:0; padding:10px 12px; font-size:14px; border-bottom:1px solid var(--border) }
+
+.editor-wrap{ display:block; height: 400px; }
+
+textarea.code{ background:#0a0d1a; color:var(--ink); border:0; padding:10px 12px; resize:none;
+  font:13px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  line-height:1.5; height:340px; outline:none; max-height:500px; overflow:auto;
+}
+textarea.stdin{ background:#0a0d1a; color:var(--ink); border:0; padding:10px 12px;
+  font:13px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  width: 100%; height: 80px;
+  resize: both;
+}
+pre.output{ margin:0; padding:12px; background:#0a0d1a; min-height:200px; max-height:400px; overflow:auto; white-space:pre-wrap; }
+.status{ display:flex; gap:12px; align-items:center; font-size:14px; padding:8px 0 }
+.dot{ width:10px; height:10px; border-radius:50%; background:var(--warn); display:inline-block }
+.dot.ok{ background:var(--ok) }
+select, input[type="text"]{ background:var(--panel); color:var(--ink); border:1px solid var(--border); border-radius:10px; padding:8px 12px }
+@media (max-width: 900px){ .grid{ grid-template-columns: 1fr } pre.output{ min-height:160px } }
+
+/* Estiliza scrollbar (funciona no Chrome/Edge) */
+textarea.code::-webkit-scrollbar,
+pre.output::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+textarea.code::-webkit-scrollbar-thumb,
+pre.output::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+/* ----------------- RESET ----------------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* ----------------- BODY ----------------- */
+html, body {
+  background-color: #0a0d1a; /* fundo escuro tipo playground */
+  color: #f4f4f4;
+  scroll-behavior: smooth;
+}
+
+/* ----------------- HEADER ----------------- */
+header {
+  background-color: #222;
+  color: white;
+  padding: 15px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+header .container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+/* ----------------- LOGO ----------------- */
+.iconex {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid darkcyan;
+  object-fit: cover;
+}
+
+/* ----------------- NAV ----------------- */
+nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ----------------- DROPDOWN ----------------- */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.submenu {
+  display: none;
+  position: absolute;
+  background-color: #333;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+  z-index: 10;
+  min-width: 180px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.submenu a {
+  color: white;
+  padding: 10px 16px;
+  display: block;
+}
+
+.submenu a:hover {
+  background-color: darkcyan;
+}
+
+.dropdown:hover .submenu {
+  display: block;
+}
+
+/* Adicione ao final do seu CSS atual */
+#brython-output {
+  font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  color: var(--ink);
+  margin: 0;
+  border: none;
+  outline: none;
+}
+
+/* Scrollbar para o output do Brython */
+#brython-output::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+#brython-output::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+/* ----------------- RESPONSIVIDADE ----------------- */
+@media(max-width: 900px) {
+  header .container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  nav {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
+
+.footer-minimalista {
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #777;
+}

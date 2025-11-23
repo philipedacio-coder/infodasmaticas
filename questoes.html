@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprendendo Informática - Laços de Repetição</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="img/images.jfif" type="image/x-icon">
+    <script src="pontuar.js"></script>
+    <style>
+        .resposta {
+            display: none;
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #444;
+            border-left: 4px solid darkcyan;
+            border-radius: 4px;
+            transition: max-height 0.3s ease, opacity 0.3s ease;
+        }
+        .resposta.show { display: block; }
+        .btn-resposta {
+            cursor: pointer;
+            background-color: darkcyan;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            margin-top: 5px;
+            border-radius: 3px;
+            font-size: 0.9rem;
+        }
+        .btn-resposta:hover { background-color: #006666; }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container">
+        <img src="img/images.jfif" alt="icone" class="iconex">
+        <h1>Info das máticas</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="conteudo.html">Conteúdo</a>
+            <a href="questoes.html">Questões</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="contato.html">links</a>
+            <a href="playground.html">Playground</a>
+        </nav>
+        <div id="placar" style="font-weight: bold;">Pontos: 0</div>
+    </div>
+</header>
+
+<main>
+<div class="texto">
+    <h2>Questões sobre Laços de Repetição (Python)</h2>
+
+    <!-- Questão 1 -->
+    <section class="questao" id="q1">
+        <div class="questao-conteudo">
+            <div class="texto-questao">
+                <h3>1. Qual laço de repetição é usado quando sabemos o número exato de iterações?</h3>
+                <p>a) while</p>
+                <p>b) for</p>
+                <p>c) if</p>
+                <p>d) switch</p>
+                <button class="btn-resposta" onclick="toggleResposta('resposta-1'); pontuar('questao1')">Ver Resposta</button>
+                <div class="resposta" id="resposta-1">
+                    <p><strong>Resposta:</strong> b) for</p>
+                </div>
+            </div>
+            <img src="img/jake pensando.gif" alt="Exemplo de for loop" class="img-questao">
+        </div>
+    </section>
+
+    <!-- Questão 2 -->
+    <section class="questao" id="q2">
+        <div class="questao-conteudo">
+            <div class="texto-questao">
+                <h3>2. Qual laço de repetição é ideal quando não sabemos o número de iterações de antemão?</h3>
+                <p>a) while</p>
+                <p>b) for</p>
+                <p>c) break</p>
+                <p>d) continue</p>
+                <button class="btn-resposta" onclick="toggleResposta('resposta-2'); pontuar('questao2')">Ver Resposta</button>
+                <div class="resposta" id="resposta-2">
+                    <p><strong>Resposta:</strong> a) while</p>
+                </div>
+            </div>
+            <img src="img/snorlax.jpeg" alt="Exemplo de while loop" class="img-questao">
+        </div>
+    </section>
+
+    <!-- Questão 3 -->
+    <section class="questao" id="q3">
+        <div class="questao-conteudo">
+            <div class="texto-questao">
+                <h3>3. Qual comando interrompe imediatamente um laço de repetição?</h3>
+                <p>a) continue</p>
+                <p>b) break</p>
+                <p>c) pass</p>
+                <p>d) return</p>
+                <button class="btn-resposta" onclick="toggleResposta('resposta-3'); pontuar('questao3')">Ver Resposta</button>
+                <div class="resposta" id="resposta-3">
+                    <p><strong>Resposta:</strong> b) break</p>
+                </div>
+            </div>
+            <img src="img/t2capa.webp" alt="Exemplo de break" class="img-questao">
+        </div>
+    </section>
+
+    <!-- Questão 4 -->
+    <section class="questao" id="q4">
+        <div class="questao-conteudo">
+            <div class="texto-questao">
+                <h3>4. Qual comando pula a iteração atual e continua para a próxima?</h3>
+                <p>a) break</p>
+                <p>b) continue</p>
+                <p>c) exit</p>
+                <p>d) pass</p>
+                <button class="btn-resposta" onclick="toggleResposta('resposta-4'); pontuar('questao4')">Ver Resposta</button>
+                <div class="resposta" id="resposta-4">
+                    <p><strong>Resposta:</strong> b) continue</p>
+                </div>
+            </div>
+            <img src="img/continue.png" alt="Exemplo de continue" class="img-questao">
+        </div>
+    </section>
+
+    <!-- Questão 5 -->
+    <section class="questao" id="q5">
+        <div class="questao-conteudo">
+            <div class="texto-questao">
+                <h3>5. Qual é a saída do código abaixo?</h3>
+                <pre><code>
+for i in range(3):
+    print(i)
+                </code></pre>
+                <p>a) 0 1 2 3</p>
+                <p>b) 0 1 2</p>
+                <p>c) 1 2 3</p>
+                <p>d) 1 2</p>
+                <button class="btn-resposta" onclick="toggleResposta('resposta-5'); pontuar('questao5')">Ver Resposta</button>
+                <div class="resposta" id="resposta-5">
+                    <p><strong>Resposta:</strong> b) 0 1 2</p>
+                </div>
+            </div>
+            <img src="img/contagem.jpg" alt="Exemplo de range em for" class="img-questao">
+        </div>
+    </section>
+
+    <!-- Questão 6 -->
+    <section class="questao" id="q6">
+        <div class="questao-conteudo">
+            <div class="texto-questao">
+                <h3>6. Qual laço é mais adequado para percorrer elementos de uma lista?</h3>
+                <p>a) for</p>
+                <p>b) while</p>
+                <p>c) if</p>
+                <p>d) switch</p>
+                <button class="btn-resposta" onclick="toggleResposta('resposta-6'); pontuar('questao6')">Ver Resposta</button>
+                <div class="resposta" id="resposta-6">
+                    <p><strong>Resposta:</strong> a) for</p>
+                </div>
+            </div>
+            <img src="img/image.png" alt="Exemplo de for percorrendo lista" class="img-questao">
+        </div>
+    </section>
+
+    <!-- Questão 7 -->
+    <section class="questao" id="q7">
+        <div class="questao-conteudo">
+            <div class="texto-questao">
+                <h3>7. Qual é o valor final de x no código abaixo?</h3>
+                <pre><code>
+x = 0
+while x < 3:
+    x += 1
+                </code></pre>
+                <p>a) 2</p>
+                <p>b) 3</p>
+                <p>c) 4</p>
+                <p>d) 0</p>
+                <button class="btn-resposta" onclick="toggleResposta('resposta-7'); pontuar('questao7')">Ver Resposta</button>
+                <div class="resposta" id="resposta-7">
+                    <p><strong>Resposta:</strong> b) 3</p>
+                </div>
+            </div>
+            <img src="img/Solve-for-X-Step-27-Version-3.jpg" alt="Exemplo de while incrementando x" class="img-questao">
+        </div>
+    </section>
+
+    <!-- Questão 8 -->
+    <section class="questao" id="q8">
+        <div class="questao-conteudo">
+            <div class="texto-questao">
+                <h3>8. Qual é a principal vantagem de usar laços de repetição?</h3>
+                <p>a) Reduzir repetição de código e automatizar tarefas.</p>
+                <p>b) Tornar o código mais lento.</p>
+                <p>c) Aumentar o tamanho do código.</p>
+                <p>d) Substituir funções.</p>
+                <button class="btn-resposta" onclick="toggleResposta('resposta-8'); pontuar('questao8')">Ver Resposta</button>
+                <div class="resposta" id="resposta-8">
+                    <p><strong>Resposta:</strong> a) Reduzir repetição de código e automatizar tarefas.</p>
+                </div>
+            </div>
+            <img src="img/yugioh.jpeg" alt="Vantagens de laços" class="img-questao">
+        </div>
+    </section>
+
+    <!-- Questões Beecrowd -->
+    <section class="questao" id="linksdequestoes">
+        <div class="questao-conteudo">
+            <div class="texto-questao">
+                <h2>Problemas "fáceis" no Beecrowd</h2>
+                <ul class="lista-problemas">
+                    <li><a href="https://judge.beecrowd.com/pt/problems/view/1018" target="_blank">Problema 1018</a></li>
+                    <li><a href="https://judge.beecrowd.com/pt/problems/view/1021" target="_blank">Problema 1021</a></li>
+                    <li><a href="https://judge.beecrowd.com/pt/problems/view/1071" target="_blank">Problema 1071</a></li>
+                    <li><a href="https://judge.beecrowd.com/pt/problems/view/1118" target="_blank">Problema 1118</a></li>
+                    <li><a href="https://judge.beecrowd.com/pt/problems/view/1146" target="_blank">Problema 1146</a></li>
+                    <li><a href="https://judge.beecrowd.com/pt/problems/view/1168" target="_blank">Problema 1168</a></li>
+                    <li><a href="https://judge.beecrowd.com/pt/problems/view/1180" target="_blank">Problema 1180</a></li>
+                    <li><a href="https://judge.beecrowd.com/pt/problems/view/1329" target="_blank">Problema 1329</a></li>
+                    <li><a href="https://judge.beecrowd.com/pt/problems/view/2484" target="_blank">Problema 2484</a></li>
+                    <li><a href="https://judge.beecrowd.com/pt/problems/view/1157" target="_blank">Problema 1157</a></li>
+                    <li><a href="https://judge.beecrowd.com/pt/problems/view/1142" target="_blank">Problema 1142</a></li>
+                    <li><a href="https://judge.beecrowd.com/pt/problems/view/2386" target="_blank">Problema 2386</a></li>
+                    <li><a href="https://judge.beecrowd.com/pt/problems/view/1768" target="_blank">Problema 1768</a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+</div>
+
+</main>
+
+    <script>
+        function toggleResposta(id) {
+            const elem = document.getElementById(id);
+            elem.classList.toggle('show');
+        }
+    </script>
+
+    <div id="toast"></div>
+
+    <footer class="footer-minimalista">
+        <p>© 2025 Info das Máticas — Desenvolvido pelo criador 🤫.</p>
+    </footer>
+
+</body>
+</html>

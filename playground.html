@@ -1,0 +1,90 @@
+  <!doctype html>
+  <html lang="pt-br">
+  <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Repeatify — Playground de Laços (Brython)</title>
+        <link rel="stylesheet" href="playGstyle.css">
+        <link rel="icon" href="img/images.jfif" type="image/x-icon">
+
+      <!-- Brython CDN 3.10.0 -->
+        <script src="https://cdn.jsdelivr.net/npm/brython@3.10.0/brython.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/brython@3.10.0/brython_stdlib.min.js"></script>
+      <!-- CodeMirror (tema + linguagem Python) -->
+        <!-- CodeMirror -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/lib/codemirror.min.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/theme/dracula.css">
+        <script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/lib/codemirror.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/mode/python/python.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/codemirror@5.65.16/addon/edit/closebrackets.js"></script>
+
+
+  </head>
+  <body>
+      <header>
+          <div class="container">
+              <img src="img/images.jfif" alt="Ícone" class="iconex">
+              <h1>Info das máticas</h1>
+              <nav>
+                  <a href="index.html">Início</a>
+                  <a href="conteudo.html">Conteúdo</a>
+                  <a href="questoes.html">Questões</a>
+                  <a href="sobre.html">Sobre</a>
+                  <a href="contato.html">links</a>
+                  <a href="playground.html">Playground</a>
+              </nav>
+          </div>
+      </header>
+
+      <main>
+
+          <div class="toolbar">
+              <button id="run" class="btn primary">Executar (Ctrl+Enter)</button>
+              <button id="clear" class="btn">Limpar saída</button>
+              <button id="download" class="btn">Baixar código</button>
+              <select id="examples">
+                  <option value="">Exemplos…</option>
+                  <option value="ex1">for 1..5</option>
+                  <option value="ex2">pares &lt; 10</option>
+                  <option value="ex3">acumulador (+=1)</option>
+                  <option value="ex4">while contador</option>
+                  <option value="ex5">laço aninhado (grade)</option>
+                  <option value="ex6">input() simulado</option>
+              </select>
+          </div>
+
+          <div class="grid">
+              <section class="panel">
+                  <h3>Editor</h3>
+                  <div class="editor-wrap">
+                      <textarea id="code" class="code" spellcheck="false">
+#Exemplo
+for i in range(1, 6):
+    print(i)
+                      </textarea>
+                  </div>
+                  <div style="border-top:1px solid var(--border)">
+                      <h3 style="margin:0">Entradas (uma por linha, para input())</h3>
+                      <textarea id="stdin" class="stdin" placeholder="Ex.:&#10;3&#10;7"></textarea>
+                  </div>
+              </section>
+
+              <section class="panel">
+                  <h3>Saída</h3>
+                  <div id="brython-output" style="min-height:200px; max-height:400px; overflow:auto; white-space:pre-wrap; padding:12px; background:#0a0d1a; color:#fff;"></div>
+                  <div class="status" style="padding:12px">
+                      <span class="dot" id="statusDot" style="width:12px; height:12px; display:inline-block; border-radius:50%; background:orange;"></span>
+                      <span id="statusText" class="muted">Pronto</span>
+                  </div>
+              </section>
+          </div>
+      </main>
+
+      <script src="playground.js"></script>
+
+      <footer class="footer-minimalista">
+        <p>© 2025 Info das Máticas — Desenvolvido pelo criador 🤫.</p>
+    </footer>
+
+  </body>
+  </html>
